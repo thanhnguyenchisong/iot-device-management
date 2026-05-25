@@ -1,6 +1,16 @@
 from datetime import datetime
 
 
+HANDSHAKE_COMMAND = {
+    "name": "Handshake",
+    "payload": {
+        "action": "handshake",
+        "client": "tkinter-ui",
+        "version": 1,
+    },
+}
+
+
 DEFAULT_COMMANDS = [
     {
         "name": "Ping",
@@ -45,6 +55,7 @@ DEFAULT_COMMANDS = [
             "timeout": 10,
         },
     },
+    HANDSHAKE_COMMAND,
 ]
 
 
